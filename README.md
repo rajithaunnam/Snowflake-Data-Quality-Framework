@@ -104,4 +104,10 @@ Retrieve the validation results and generate the Excel report.
 
 Note
 
-Snowflake credentials are not included in this repository. Configure your own credentials before running the project.
+Snowflake credentials are not included in this repository.
+
+Users must configure their own Snowflake account details before running the project.
+
+The Snowflake stored procedure must be created in the database before executing the Python script.
+
+The Excel report is generated after successfully executing the validation procedure.
